@@ -1,16 +1,56 @@
-## Hi there 👋
+<img width="100%" src="Abc.png" alt="Muttu Handigund, Cloud and DevOps Engineer">
 
-<!--
-**MuttuVittal818/muttuvittal818** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi 👋, I'm Muttu Handigund
 
-Here are some ideas to get you started:
+🚀 Cloud & DevOps | AWS | Kubernetes | Terraform | CI/CD | AI
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🔥 About Me
+
+* 💼 Network Engineer with 1.5 years of experience, passionate about Cloud, DevOps and AI
+* ☁️ Skilled in cloud platforms, container orchestration and infrastructure automation
+* ⚡ Build CI/CD pipelines to automate and optimize deployments
+* 🤖 Interested in AI-based incident resolution
+* 📊 Focused on performance, availability and scalable, customer-facing solutions
+
+---
+
+## 🛠️ Tech Stack
+
+### ☁️ Cloud & Containers
+
+AWS | GCP | Docker | Kubernetes | Helm
+
+### 🤖 Generative AI
+
+AWS Bedrock
+
+### 🔁 CI/CD & Automation
+
+Jenkins | GitLab | Terraform | Ansible
+
+### 📊 Testing, Security & Monitoring
+
+SonarQube | Trivy | Prometheus | Grafana | Dynatrace | ELK (Kibana) | Splunk
+
+### 💻 Languages & OS
+
+Python | Shell Script | Groovy | Linux
+
+### 🤝 Code & Collaboration
+
+Git | GitHub | Bitbucket | Jira | Confluence
+
+---
+
+## 📫 Connect With Me
+
+* Portfolio: [muttuhandigund.vercel.app](https://muttuhandigund.vercel.app/)
+* LinkedIn: [linkedin.com/in/muttu-handigund](https://www.linkedin.com/in/muttu-handigund/)
+* Email: [muttuvittal5060@gmail.com](mailto:muttuvittal5060@gmail.com)
+* LeetCode: [Muttu_Handigund](https://leetcode.com/u/Muttu_Handigund/)
+
+---
+
+⭐️ Passionate about Cloud, DevOps & AI | Always Learning & Building
