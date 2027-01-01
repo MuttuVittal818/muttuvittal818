@@ -110,6 +110,9 @@ I use practical labs to turn concepts into working knowledge. I'll add repositor
     height="170"
   />
 </p>
+
+</div>
+
 ---
 
 ## 🌐 Find Me Online
