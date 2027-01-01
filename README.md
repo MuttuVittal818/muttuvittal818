@@ -33,11 +33,11 @@ I'm expanding my skills into **Cloud, DevOps and AI**, building on my networking
 
 ### ☁️ Cloud & AI
 <p><img src="https://skillicons.dev/icons?i=aws,gcp" alt="AWS and GCP"></p>
-**Exploring:** AWS Bedrock and AI-assisted engineering tools.
+Exploring: AWS Bedrock and AI-assisted engineering tools.
 
 ### 📦 Containers & Orchestration
 <p><img src="https://skillicons.dev/icons?i=docker,kubernetes" alt="Docker and Kubernetes"></p>
-**Also learning:** Helm and container deployment workflows.
+Also learning: Helm and container deployment workflows.
 
 ### 🔁 CI/CD & Infrastructure Automation
 <p><img src="https://skillicons.dev/icons?i=jenkins,terraform,ansible,githubactions,gitlab" alt="Jenkins, Terraform, Ansible, GitHub Actions and GitLab"></p>
