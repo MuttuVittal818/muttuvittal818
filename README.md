@@ -61,12 +61,8 @@ Also learning: Helm and container deployment workflows.
 <p><img src="https://skillicons.dev/icons?i=html,css,react,nodejs,spring,mysql,mongodb" alt="HTML, CSS, React, Node.js, Spring, MySQL and MongoDB"></p>
 
 ### 🤝 Collaboration & Tools
-<p>
-<a href="https://git-scm.com/"><img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"></a>
-<a href="https://github.com/MuttuVittal818"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-<a href="https://bitbucket.org/"><img src="https://img.shields.io/badge/Bitbucket-0052CC?style=for-the-badge&logo=bitbucket&logoColor=white" alt="Bitbucket"></a>
-<a href="https://www.atlassian.com/software/jira"><img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira"></a>
-<a href="https://www.atlassian.com/software/confluence"><img src="https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&logo=confluence&logoColor=white" alt="Confluence"></a>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,bitbucket,jira,confluence,vscode&theme=dark" />
 </p>
 
 ---
