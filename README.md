@@ -93,10 +93,10 @@ Monitoring & DevSecOps     ██░░░░░░░░  Exploring
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="GitHub statistics">
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&theme=transparent" alt="Most used languages">
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=MuttuVittal818&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="GitHub statistics">
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MuttuVittal818&layout=compact&hide_border=true&theme=transparent" alt="Most used languages">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&hide_border=true&theme=github-compact" alt="GitHub contribution activity">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=MuttuVittal818&hide_border=true&theme=github-compact" alt="GitHub contribution activity">
 
 </div>
 
