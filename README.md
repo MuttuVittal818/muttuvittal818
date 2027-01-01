@@ -115,8 +115,8 @@ I use practical labs to turn concepts into working knowledge. I'll add repositor
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <a href="https://muttuvittal818.github.io/github-daily-commit-chart/">
-    <img src="https://img.shields.io/badge/View-Daily_Commit_Activity-238636?style=for-the-badge&logo=github&logoColor=white" alt="View daily commit activity"/>
+  <a href="https://github-readme-activity-graph.vercel.app/graph?username=muttuvittal818&from=2027-01-01&to=2027-12-31&theme=tokyo-night">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=muttuvittal818&from=2027-01-01&to=2027-12-31&theme=tokyo-night&hide_border=true" width="100%" />
   </a>
 </p>
 
