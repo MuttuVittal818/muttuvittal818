@@ -1,4 +1,4 @@
-<img height="200" width="1200" src="Abc.png" alt="Image">
+<img height="200" width="1200" src="bgkimg.png" alt="Image">
 
 <h1 align="center">Hi 👋, I'm Muttu Handigund</h1>
 <h3 align="center">A passionate Software Engineer from INDIA</h3>
