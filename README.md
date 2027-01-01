@@ -110,6 +110,8 @@ I use practical labs to turn concepts into working knowledge. I'll add repositor
   />
 </p>
 
+---
+
 ## 📊 GitHub Statistics
 
 <div align="center">
