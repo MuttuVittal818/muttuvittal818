@@ -18,4 +18,4 @@ jobs:
       - uses: pipipi-dev/gcchart@v1
         with:
           outputs: |
-             contributions-commits.svg?types=commit&granularity=day&cumulative=false&style=clean&theme=light
+             contributions-commits.svg?period=365&granularity=day&types=commit&cumulative=false&style=clean&theme=light
