@@ -104,8 +104,6 @@ I use practical labs to turn concepts into working knowledge. I'll add repositor
   <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=muttuvittal818&layout=compact&theme=tokyonight&hide_border=true" height="180" />
 </p>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=MuttuVittal818&show_icons=true&hide_border=true&theme=tokyonight" alt="GitHub statistics">
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MuttuVittal818&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages">
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=MuttuVittal818&theme=tokyo-night&hide_border=true" alt="GitHub contribution graph">
 
 </div>
