@@ -62,7 +62,7 @@ Also learning: Helm and container deployment workflows.
 
 ### 🤝 Collaboration & Tools
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,bitbucket,jira,confluence,vscode&theme=dark"/>
+  <img src="https://skillicons.dev/icons?i=git,github,bitbucket,vscode&theme=dark" />
 </p>
 
 ---
