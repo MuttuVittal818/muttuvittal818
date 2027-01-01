@@ -109,21 +109,6 @@ I use practical labs to turn concepts into working knowledge. I'll add repositor
     height="170"
   />
 </p>
-
----
-
-## 📊 GitHub Statistics
-
-<h2 align="center">GitHub Commit Activity</h2>
-
-<p align="center">
-  <img
-    src="https://raw.githubusercontent.com/muttuvittal818/muttuvittal818/output/contributions-commits.svg"
-    width="100%"
-    alt="GitHub Commit Activity"
-  />
-</p>
-
 ---
 
 ## 🌐 Find Me Online
