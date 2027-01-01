@@ -98,12 +98,12 @@ I use practical labs to turn concepts into working knowledge. I'll add repositor
 <div>
 
 <p align="center">
-  <img
-  src="https://github-readme-activity-graph.vercel.app/graph?username=muttuvittal818&from=2027-01-01&to=2027-12-31&theme=github-light&hide_border=true&area=false"
+<img
+  src="https://github-readme-activity-graph.vercel.app/graph?username=muttuvittal818&from=2027-01-01&to=2027-12-31&bg_color=ffffff&color=2563eb&line=2563eb&point=1d4ed8&area_color=93c5fd&area=true&hide_border=true"
   width="400"
   height="180"
   alt="2027 GitHub Commit Activity"
-  />
+/>
   <img
     src="https://github-stats-extended.vercel.app/api/top-langs/?username=muttuvittal818&layout=compact&theme=tokyonight&hide_border=true"
     width="400"
