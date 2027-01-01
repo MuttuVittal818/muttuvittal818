@@ -99,9 +99,10 @@ I use practical labs to turn concepts into working knowledge. I'll add repositor
 
 <p align="center">
 <img
-  src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=muttuvittal818&from=2027-01-01&to=2027-01-31&bg_color=ffffff&color=2563eb&line=2563eb&point=1d4ed8&area_color=bfdbfe&area=true&hide_border=true"
+  src="https://github-readme-activity-graph.vercel.app/graph?username=muttuvittal818&from=2027-01-01&to=2027-01-31&theme=react-dark&bg_color=0D1117&color=00E5FF&line=FF00FF&point=FFD700&area=true&hide_border=true&custom_title=January%202027%20Contributions"
   width="100%"
-  alt="January 2027 GitHub Contributions"
+  height="250"
+  alt="January 2027 GitHub Contribution Graph"
 />
   <img
     src="https://github-stats-extended.vercel.app/api/top-langs/?username=muttuvittal818&layout=compact&theme=tokyonight&hide_border=true"
