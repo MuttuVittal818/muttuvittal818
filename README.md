@@ -106,7 +106,7 @@ I use practical labs to turn concepts into working knowledge. I'll add repositor
   <img
     src="https://github-stats-extended.vercel.app/api/top-langs/?username=muttuvittal818&layout=compact&theme=tokyonight&hide_border=true"
     width="400"
-    height="180"
+    height="175"
   />
 </p>
 
