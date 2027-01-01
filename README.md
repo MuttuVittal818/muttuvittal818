@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="Abc.png" alt="Muttu Handigund - Cloud, AI and DevOps">
+<img width="100%" src="bgkimg.png" alt="Muttu Handigund - Cloud, AI and DevOps">
 
 # Hi 👋, I'm Muttu Handigund
 
