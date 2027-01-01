@@ -108,7 +108,13 @@ I use practical labs to turn concepts into working knowledge. I'll add repositor
     width="400"
     height="170"
   />
+  <img
+    src="https://raw.githubusercontent.com/muttuvittal818/muttuvittal818/output/contributions-commits.svg"
+    width="100%"
+    alt="Daily GitHub Commits"
+  />
 </p>
+
 ---
 
 ## 🌐 Find Me Online
