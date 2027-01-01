@@ -116,17 +116,7 @@ I use practical labs to turn concepts into working knowledge. I'll add repositor
 
 <p align="center">
   <a href="https://muttuvittal818.github.io/github-daily-commit-chart/">
-    <img
-      src="https://muttuvittal818.github.io/github-daily-commit-chart/preview.png"
-      width="100%"
-      alt="GitHub Daily Commit Activity Chart"
-    />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://muttuvittal818.github.io/github-daily-commit-chart/">
-    📅 View Daily Commits — Select Year
+    <img src="https://img.shields.io/badge/View-Daily_Commit_Activity-238636?style=for-the-badge&logo=github&logoColor=white" alt="View daily commit activity"/>
   </a>
 </p>
 
