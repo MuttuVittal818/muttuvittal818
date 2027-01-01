@@ -93,7 +93,7 @@ I use practical labs to turn concepts into working knowledge. I'll add repositor
 
 ---
 
-## 📈 GitHub Activity
+## 📈 GitHub Contribution Activity
 
 <div>
 
@@ -114,11 +114,20 @@ I use practical labs to turn concepts into working knowledge. I'll add repositor
 
 ## 📊 GitHub Statistics
 
-<div align="center">
+<p align="center">
+  <a href="https://github.com/muttuvittal818">
+    <img
+      src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=muttuvittal818&from=2027-01-01&to=2027-12-31&height=300&width=900&theme=tokyo-night&hide_border=true"
+      width="100%"
+    />
+  </a>
+</p>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=MuttuVittal818&theme=tokyo-night&hide_border=true" alt="GitHub contribution graph">
-
-</div>
+<p align="center">
+  <a href="https://github.com/muttuvittal818">
+    View GitHub profile and select contribution activity by year →
+  </a>
+</p>
 
 ---
 
