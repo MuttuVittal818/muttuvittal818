@@ -4,7 +4,9 @@
 
 # Hi 👋, I'm Muttu Handigund
 
-**Learning, building and automating reliable technology solutions.**
+**🚀 DevOps Engineer | ☁️ Cloud | 🟠 AWS | ☸️ Kubernetes | 🏗️ Terraform | 🔄 CI/CD | ⚙️ Cloud Automation**
+
+🚀 **Learning • 💡 Building • ⚙️ Automating reliable technology solutions.**
 
 <p>
 <a href="mailto:muttuvittal5060@gmail.com">📧 <strong>muttuvittal5060@gmail.com</strong></a>
@@ -111,16 +113,10 @@ I use practical labs to turn concepts into working knowledge. I'll add repositor
 <a href="https://www.hackerrank.com/profile/muttuvittal818"><img src="https://img.shields.io/badge/HackerRank-muttuvittal818-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank"></a>
 <a href="https://www.reddit.com/user/Expensive_Metal2291/"><img src="https://img.shields.io/badge/Reddit-Expensive__Metal2291-FF4500?style=for-the-badge&logo=reddit&logoColor=white" alt="Reddit"></a>
 </p>
-
-**Email:** [muttuvittal5060@gmail.com](mailto:muttuvittal5060@gmail.com)  
-**Location:** Bengaluru, India
-
 ---
 
 <div align="center">
 
-**Cloud • AI • DevOps**
-
-*Always learning. Building with purpose. Improving through practice.* 🚀
+**Always learning. Building with purpose. Improving through practice.** 🚀
 
 </div>
