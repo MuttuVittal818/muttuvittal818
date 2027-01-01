@@ -7,6 +7,20 @@
 **Learning, building and automating reliable technology solutions.**
 
 <p>
+<a href="mailto:muttuvittal5060@gmail.com">📧 <strong>muttuvittal5060@gmail.com</strong></a>
+&nbsp; | &nbsp;
+📍 <strong>Bengaluru, India</strong>
+</p>
+<p>
+<a href="https://github.com/MuttuVittal818"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+<a href="https://www.linkedin.com/in/muttu-handigund/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://muttuhandigund.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-6C63FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+</p>
+</div>
+
+---
+
+<p>
 <a href="https://github.com/MuttuVittal818"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 <a href="https://www.linkedin.com/in/muttu-handigund/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="https://muttuhandigund.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-6C63FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
