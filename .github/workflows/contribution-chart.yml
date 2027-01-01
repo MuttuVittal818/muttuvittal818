@@ -1,0 +1,21 @@
+
+name: Update GitHub Contribution Chart
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - uses: pipipi-dev/gcchart@v1
+        with:
+          outputs: |
+            contributions-commits.svg?types=commit&granularity=day&cumulative=false&style=clean&theme=dark
