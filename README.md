@@ -115,17 +115,18 @@ I use practical labs to turn concepts into working knowledge. I'll add repositor
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <a href="https://github.com/muttuvittal818">
+  <a href="https://muttuvittal818.github.io/github-daily-commit-chart/">
     <img
-      src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=muttuvittal818&from=2027-01-01&to=2027-12-31&height=300&width=900&theme=tokyo-night&hide_border=true"
+      src="https://muttuvittal818.github.io/github-daily-commit-chart/preview.png"
       width="100%"
+      alt="GitHub Daily Commit Activity Chart"
     />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/muttuvittal818">
-    View GitHub profile and select contribution activity by year →
+  <a href="https://muttuvittal818.github.io/github-daily-commit-chart/">
+    📅 View Daily Commits — Select Year
   </a>
 </p>
 
