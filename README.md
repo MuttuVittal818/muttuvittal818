@@ -1,35 +1,121 @@
-<img height="200" width="1200" src="bgkimg.png" alt="Image">
+<div align="center">
 
-<h1 align="center">Hi 👋, I'm Muttu Handigund</h1>
-<h3 align="center">A passionate Software Engineer from INDIA</h3>
+<img width="100%" src="Abc.png" alt="Muttu Handigund - Cloud, AI and DevOps">
 
-🔭 I’m currently working on **Full-Stack Developement**
+# Hi 👋, I'm Muttu Handigund
 
-🌱 I’m currently learning **Advance Java and Spring Boot**
+### Cloud • AI • DevOps
 
-👯 I’m looking to collaborate on **Web and Android application development**
+**Learning, building and automating reliable technology solutions.**
 
-📫 How to reach me **muttuvittal818@gmail.com**
+<p>
+<a href="https://github.com/MuttuVittal818"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+<a href="https://www.linkedin.com/in/muttu-handigund/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://muttuhandigund.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-6C63FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+</p>
+</div>
 
-📄 Know about my experiences <a href="https://muttuhandigund.vercel.app/"> <b>Click Here</b></a>
+---
 
+## 👨‍💻 About Me
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/muttu-handigund/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="linkedin.com/in/muttu-handigund" height="40" width="40" /></a>
-        <a href="https://leetcode.com/u/Muttu_Handigund/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="https://www.leetcode.com/Muttu_Handigund" height="40" width="40" /></a>
-        <a href="https://www.hackerrank.com/profile/muttuvittal818" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="https://www.hackerrank.com/muttuvittal818" height="40" width="40" /></a></p>
+I'm a Network Engineer with 1.5+ years of experience in the telecom and networking domain. My experience includes network scripting, configuration validation and technical delivery workflows.
 
+I'm expanding my skills into **Cloud, DevOps and AI**, building on my networking foundation while learning infrastructure automation, cloud platforms and modern deployment practices.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> 
-<a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a>
-<a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a><a href="https://www.w3schools.com/css/" target="_blank"><img src="https://profilinator.rishav.dev/skills-assets/css3-original-wordmark.svg" alt="CSS3" height="50" /></a><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> 
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> 
+- 🌐 Networking and telecom scripting experience
+- ☁️ Developing knowledge of cloud platforms and infrastructure
+- ⚙️ Learning containers, orchestration and CI/CD automation
+- 🤖 Exploring practical AI applications for engineering workflows
+- 🎯 Working towards a Cloud / DevOps engineering role
+
+---
+
+## 🧰 Technology Stack
+
+### ☁️ Cloud & AI
+<p><img src="https://skillicons.dev/icons?i=aws,gcp" alt="AWS and GCP"></p>
+**Exploring:** AWS Bedrock and AI-assisted engineering tools.
+
+### 📦 Containers & Orchestration
+<p><img src="https://skillicons.dev/icons?i=docker,kubernetes" alt="Docker and Kubernetes"></p>
+**Also learning:** Helm and container deployment workflows.
+
+### 🔁 CI/CD & Infrastructure Automation
+<p><img src="https://skillicons.dev/icons?i=jenkins,terraform,ansible,githubactions,gitlab" alt="Jenkins, Terraform, Ansible, GitHub Actions and GitLab"></p>
+
+### 📊 Monitoring, Testing & Security
+`Prometheus` · `Grafana` · `Dynatrace` · `ELK / Kibana` · `Splunk` · `SonarQube` · `Trivy`
+
+### 💻 Programming & Operating Systems
+<p><img src="https://skillicons.dev/icons?i=python,java,js,php,bash,linux" alt="Python, Java, JavaScript, PHP, Bash and Linux"></p>
+
+### 🌐 Web & Data Technologies
+<p><img src="https://skillicons.dev/icons?i=html,css,react,nodejs,spring,mysql,mongodb" alt="HTML, CSS, React, Node.js, Spring, MySQL and MongoDB"></p>
+
+### 🤝 Collaboration & Tools
+`Git` · `GitHub` · `Bitbucket` · `Jira` · `Confluence`
+
+---
+
+## 🛠️ Current Learning & Practice
+
+| Focus | What I'm practising |
+|---|---|
+| Cloud | AWS services, cloud networking, IAM and compute |
+| Containers | Docker images, containers and Kubernetes workloads |
+| CI/CD | Build and deployment pipelines with Jenkins and GitHub Actions |
+| Infrastructure as Code | Infrastructure provisioning with Terraform |
+| Configuration management | System configuration automation with Ansible |
+| Monitoring | Metrics, dashboards, logs and alerting |
+| AI | AI-assisted workflows and AWS Bedrock |
+
+---
+
+## 🚀 Hands-on Projects
+
+I use practical labs to turn concepts into working knowledge. I'll add repository links as each project is published.
+
+- **Cloud Infrastructure Lab** — cloud resources, access control and networking.
+- **Container Deployment Lab** — packaging and running applications with Docker.
+- **CI/CD Automation Lab** — repeatable build and deployment workflows.
+- **Infrastructure as Code Lab** — managing infrastructure with Terraform.
+- **Monitoring Lab** — exploring application and infrastructure visibility.
+
+---
+
+## 📈 GitHub Activity
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=MuttuVittal818&show_icons=true&hide_border=true&theme=tokyonight" alt="GitHub statistics">
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MuttuVittal818&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=MuttuVittal818&theme=tokyo-night&hide_border=true" alt="GitHub contribution graph">
+
+</div>
+
+---
+
+## 🌐 Find Me Online
+
+<p>
+<a href="https://muttuhandigund.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-muttuhandigund.vercel.app-6C63FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+<a href="https://github.com/MuttuVittal818"><img src="https://img.shields.io/badge/GitHub-MuttuVittal818-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+<a href="https://www.linkedin.com/in/muttu-handigund/"><img src="https://img.shields.io/badge/LinkedIn-muttu--handigund-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://leetcode.com/u/Muttu_Handigund/"><img src="https://img.shields.io/badge/LeetCode-Muttu__Handigund-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"></a>
+<a href="https://www.hackerrank.com/profile/muttuvittal818"><img src="https://img.shields.io/badge/HackerRank-muttuvittal818-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank"></a>
+<a href="https://www.reddit.com/user/Expensive_Metal2291/"><img src="https://img.shields.io/badge/Reddit-Expensive__Metal2291-FF4500?style=for-the-badge&logo=reddit&logoColor=white" alt="Reddit"></a>
 </p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=muttuvittal818&show_icons=true&locale=en&layout=compact" alt="muttuvittal818" /></p>
+**Email:** [muttuvittal5060@gmail.com](mailto:muttuvittal5060@gmail.com)  
+**Location:** Bengaluru, India
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=muttuvittal818&show_icons=true&locale=en" alt="muttuvittal818" /></p>
+---
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=muttuvittal818&" alt="muttuvittal818" /></p>
+<div align="center">
+
+**Cloud • AI • DevOps**
+
+*Always learning. Building with purpose. Improving through practice.* 🚀
+
+</div>
