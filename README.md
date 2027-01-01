@@ -4,7 +4,7 @@
 
 # Hi 👋, I'm Muttu Handigund
 
-**🚀 DevOps Engineer | ☁️ Cloud | 🟠 AWS | ☸️ Kubernetes | 🏗️ Terraform | 🔄 CI/CD | ⚙️ Cloud Automation**
+**🚀 DevOps | ☁️ Cloud | 🟠 AWS | ☸️ Kubernetes | 🏗️ Terraform | 🔄 CI/CD | ⚙️ Cloud Automation**
 
 🚀 **Learning • 💡 Building • ⚙️ Automating reliable technology solutions.**
 
