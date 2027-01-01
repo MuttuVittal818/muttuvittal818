@@ -4,8 +4,6 @@
 
 # Hi 👋, I'm Muttu Handigund
 
-### Cloud • AI • DevOps
-
 **Learning, building and automating reliable technology solutions.**
 
 <p>
