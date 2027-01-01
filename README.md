@@ -97,8 +97,10 @@ I use practical labs to turn concepts into working knowledge. I'll add repositor
 
 <div>
 
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=muttuvittal818&layout=compact&theme=tokyonight&hide_border=true"/>
-
+<p align="left">
+  <img src="https://github-stats-extended.vercel.app/api?username=muttuvittal818&show_icons=true&theme=tokyonight&hide_border=true" height="180" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=muttuvittal818&layout=compact&theme=tokyonight&hide_border=true" height="180" />
+</p>
 ## 📊 GitHub Statistics
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=MuttuVittal818&theme=tokyo-night&hide_border=true" alt="GitHub contribution graph">
 
