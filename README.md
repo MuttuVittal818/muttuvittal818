@@ -54,6 +54,7 @@ Also learning: Helm and container deployment workflows.
 ### 🛡️ Monitoring, Testing & Security
 <p><img src="https://skillicons.dev/icons?i=prometheus,grafana,elasticsearch,splunk,sonarqube" alt="Prometheus, Grafana, Elasticsearch, Splunk and SonarQube"></p>
 Also learning: Monitoring, Testing & Security tools, including Prometheus, Grafana, Dynatrace, ELK, Splunk, SonarQube and Trivy.
+
 ### 💻 Programming & Operating Systems
 <p><img src="https://skillicons.dev/icons?i=python,java,js,php,bash,linux" alt="Python, Java, JavaScript, PHP, Bash and Linux"></p>
 
