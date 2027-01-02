@@ -30,7 +30,7 @@ I'm a Network Engineer with 1.5+ years of experience in the telecom and networki
 
 I'm expanding my skills into **Cloud, DevOps and AI**, building on my networking foundation while learning infrastructure automation, cloud platforms and modern deployment practices.
 
-- 🌐 Networking and telecom scripting experience
+- 🌐 Networking and telecom, Bash scripting and Linux experience
 - ☁️ Developing knowledge of cloud platforms and infrastructure
 - ⚙️ Learning containers, orchestration and CI/CD automation
 - 🤖 Exploring practical AI applications for engineering workflows
