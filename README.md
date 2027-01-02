@@ -52,11 +52,8 @@ Also learning: Helm and container deployment workflows.
 <p><img src="https://skillicons.dev/icons?i=jenkins,terraform,ansible,githubactions,gitlab" alt="Jenkins, Terraform, Ansible, GitHub Actions and GitLab"></p>
 
 ### 🛡️ Monitoring, Testing & Security
-
-<p>
-  <img src="https://skillicons.dev/icons?i=prometheus,grafana,elasticsearch,splunk,sonarqube" alt="Prometheus, Grafana, Elasticsearch, Splunk and SonarQube">
-</p>
-
+<p><img src="https://skillicons.dev/icons?i=prometheus,grafana,elasticsearch,splunk,sonarqube" alt="Prometheus, Grafana, Elasticsearch, Splunk and SonarQube"></p>
+Also learning: Monitoring, Testing & Security tools, including Prometheus, Grafana, Dynatrace, ELK, Splunk, SonarQube and Trivy.
 ### 💻 Programming & Operating Systems
 <p><img src="https://skillicons.dev/icons?i=python,java,js,php,bash,linux" alt="Python, Java, JavaScript, PHP, Bash and Linux"></p>
 
@@ -74,12 +71,23 @@ Also learning: Helm and container deployment workflows.
 
 | Focus | What I'm practising |
 |---|---|
-| Cloud | AWS services, cloud networking, IAM and compute |
-| Containers | Docker images, containers and Kubernetes workloads |
-| CI/CD | Build and deployment pipelines with Jenkins and GitHub Actions |
-| Infrastructure as Code | Infrastructure provisioning with Terraform |
-| Configuration management | System configuration automation with Ansible |
-| Monitoring | Metrics, dashboards, logs and alerting |
+| ☁️ Cloud | AWS, EC2, S3, IAM, VPC, AWS Bedrock |
+| 🐧 Operating Systems | Windows, Linux, Bash Scripting, Shell Commands |
+| 🐍 Programming | Python, Automation Scripting, Java |
+| 📦 Containers | Docker, Kubernetes |
+| 🔄 CI/CD | Jenkins, GitHub Actions |
+| 🏗️ Infrastructure as Code | Terraform |
+| ⚙️ Configuration Management | Ansible |
+| 🚀 GitOps & Deployment | Helm, Argo CD |
+| 📊 Monitoring & Observability | Prometheus, Grafana, Dynatrace, ELK, Kibana, Splunk |
+| 🔐 DevSecOps & Testing | SonarQube, Trivy |
+| 🤖 AI & Automation | Amazon Q, AWS Bedrock, GitHub Copilot, Cursor AI |
+| 🌐 Web Technologies | HTML, CSS, React, Node.js |
+| 🗄️ Databases | MySQL, MongoDB |
+| 🔧 Version Control | Git, GitHub |
+| 🧠 Problem Solving | Data Structures & Algorithms (DSA) |
+
+**Also learning:** Advanced Kubernetes, Helm and container deployment workflows, GitOps, cloud automation and AI-powered DevOps practices.ing |
 | AI | AI-assisted workflows and AWS Bedrock |
 
 ---
