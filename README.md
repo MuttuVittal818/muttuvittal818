@@ -26,7 +26,7 @@
 
 ## 👨‍💻 About Me
 
-I'm a Network Engineer with 1.5+ years of experience in the telecom and networking domain. My experience includes network scripting, configuration validation and technical delivery workflows.
+I'm a Cloud Engineer with 1.5+ years of experience in the telecom and networking domain. My experience includes network scripting, configuration validation and technical delivery workflows.
 
 I'm expanding my skills into **Cloud, DevOps and AI**, building on my networking foundation while learning infrastructure automation, cloud platforms and modern deployment practices.
 
