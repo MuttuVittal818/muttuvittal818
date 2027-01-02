@@ -51,8 +51,11 @@ Also learning: Helm and container deployment workflows.
 ### 🔁 CI/CD & Infrastructure Automation
 <p><img src="https://skillicons.dev/icons?i=jenkins,terraform,ansible,githubactions,gitlab" alt="Jenkins, Terraform, Ansible, GitHub Actions and GitLab"></p>
 
-### 📊 Monitoring, Testing & Security
-`Prometheus` · `Grafana` · `Dynatrace` · `ELK / Kibana` · `Splunk` · `SonarQube` · `Trivy`
+### 🛡️ Monitoring, Testing & Security
+
+<p>
+  <img src="https://skillicons.dev/icons?i=prometheus,grafana,elasticsearch,splunk,sonarqube" alt="Prometheus, Grafana, Elasticsearch, Splunk and SonarQube">
+</p>
 
 ### 💻 Programming & Operating Systems
 <p><img src="https://skillicons.dev/icons?i=python,java,js,php,bash,linux" alt="Python, Java, JavaScript, PHP, Bash and Linux"></p>
