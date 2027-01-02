@@ -95,13 +95,17 @@ Also learning: Monitoring, Testing & Security tools, including Prometheus, Grafa
 
 ## 🚀 Hands-on Projects
 
-I use practical labs to turn concepts into working knowledge. I'll add repository links as each project is published.
+I believe in learning by building. I develop practical projects to strengthen my skills in Cloud, DevOps, automation and web technologies.
 
-- **Cloud Infrastructure Lab** — cloud resources, access control and networking.
-- **Container Deployment Lab** — packaging and running applications with Docker.
-- **CI/CD Automation Lab** — repeatable build and deployment workflows.
-- **Infrastructure as Code Lab** — managing infrastructure with Terraform.
-- **Monitoring Lab** — exploring application and infrastructure visibility.
+- 🌐 **[Personal Portfolio Website](https://muttuhandigund.vercel.app/)** — Showcasing my technical skills, projects and professional journey.
+- 📊 **GitHub Contribution Graph** — Visualizing GitHub contributions and activity tracking.
+- ☁️ **Cloud Infrastructure Lab** — AWS resources, IAM, EC2, S3 and cloud networking.
+- 🐳 **Docker Containerization Lab** — Building and managing containerized applications.
+- 🔄 **CI/CD Automation Lab** — Automated build and deployment pipelines using Jenkins and GitHub Actions.
+- 🏗️ **Infrastructure as Code Lab** — Infrastructure provisioning and management using Terraform.
+- ☸️ **Kubernetes Deployment Lab** — Container orchestration using Kubernetes and Helm.
+- 📈 **Monitoring & Observability Lab** — Monitoring and logging using Prometheus, Grafana and ELK.
+- 🔐 **DevSecOps Lab** — Code quality and vulnerability scanning using SonarQube and Trivy.
 
 ---
 
